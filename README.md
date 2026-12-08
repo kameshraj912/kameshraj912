@@ -6,7 +6,7 @@ I am in the second year of my Data Science degree at the University of Melbourne
 
 - **Machine learning:** classification, regression, clustering, and PCA in scikit-learn, with cross-validation, ROC-AUC, feature engineering, and hyperparameter tuning.
 - **Statistics and bioinformatics:** hypothesis testing, regression, and Gene Ontology enrichment (ORA and GSEA) in R.
-- **LLMs and agents:** LLM APIs (Claude, OpenAI), prompt design, and multi-agent pipelines with tests and review gates.
+- **LLMs and agents:** LLM APIs, prompt design, and multi-agent pipelines with tests and review gates.
 - **Languages:** Python, R, SQL, C.
 - **Learning next:** small language models (SLMs), on-device ML, and deep tech more broadly.
 

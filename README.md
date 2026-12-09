@@ -1,6 +1,6 @@
 ## Hi, I'm Raj
 
-I am in the second year of my Data Science degree at the University of Melbourne. I work across machine learning, statistics, and LLM systems, and I like building things.
+I am a BSC Data Science student at the University of Melbourne. I work across machine learning, statistics, and LLM systems, and I like building things.
 
 **What I work with**
 
